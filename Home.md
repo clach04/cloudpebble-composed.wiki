@@ -1,5 +1,8 @@
 Welcome to the cloudpebble-composed wiki!
 
+Also see https://github.com/iSevenDays/cloudpebble-composed
+
+handle greater load for qemu) and how I fixed this issue was to add this line above the ./configure under the qemu-controller Dockerfile: `cd util && \ sed '43,51 s/.*//g' memfd.c > memfd.c.1 && mv memfd.c.1 memfd.c && \ cd .. && \` 
 
 From https://www.reddit.com/r/pebble/comments/bza6yq/how_to_get_cloudpebble_working_on_a_local_computer/
 
